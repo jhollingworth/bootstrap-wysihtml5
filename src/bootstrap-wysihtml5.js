@@ -94,6 +94,7 @@ function Wysihtml5Config() {
         "li": {},
         "h1": {},
         "h2": {},
+	"h3": {},
         "blockquote": {},
         "u": 1,
         "img": {
