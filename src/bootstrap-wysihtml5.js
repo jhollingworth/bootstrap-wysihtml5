@@ -157,6 +157,7 @@
                 'style': "display:none"
             });
 
+
             for(var key in defaultOptions) {
                 var value = false;
 
@@ -187,7 +188,7 @@
 
             if(options.toolbar) {
                 for(key in options.toolbar) {
-                   toolbar.append(options.toolbar[key]);
+                  toolbar.append(options.toolbar[key]);
                 }
             }
 
