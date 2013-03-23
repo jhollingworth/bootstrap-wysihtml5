@@ -50,6 +50,10 @@
                 "</div>" +
                 "<div class='modal-body'>" +
                   "<input value='http://' class='bootstrap-wysihtml5-insert-link-url input-xlarge'>" +
+                  "<select class='bootstrap-wysihtml5-insert-target-link input-xlarge'>" +
+                      "<option value='_blank'>Open on other window</option>" +
+                      "<option value='_self'>Open on same window</option>" +
+                  "</select>" +
                 "</div>" +
                 "<div class='modal-footer'>" +
                   "<a href='#' class='btn' data-dismiss='modal'>" + locale.link.cancel + "</a>" +
@@ -282,13 +286,17 @@
             var self = this;
             var insertLinkModal = toolbar.find('.bootstrap-wysihtml5-insert-link-modal');
             var urlInput = insertLinkModal.find('.bootstrap-wysihtml5-insert-link-url');
+            var targetInput = insertLinkModal.find('.bootstrap-wysihtml5-insert-target-link');
             var insertButton = insertLinkModal.find('a.btn-primary');
             var initialValue = urlInput.val();
+            var initialTarget = targetInput.val();
             var caretBookmark;
 
             var insertLink = function() {
                 var url = urlInput.val();
                 urlInput.val(initialValue);
+                targetInput.find('option').removeAttr('selected');
+                targetInput.find('option[value="'+initialTarget+'"]').attr('selected', 'selected');
                 self.editor.currentView.element.focus();
                 if (caretBookmark) {
                   self.editor.composer.selection.setBookmark(caretBookmark);
@@ -296,7 +304,7 @@
                 }
                 self.editor.composer.commands.exec("createLink", {
                     href: url,
-                    target: "_blank",
+                    target: targetInput.val(),
                     rel: "nofollow"
                 });
             };
