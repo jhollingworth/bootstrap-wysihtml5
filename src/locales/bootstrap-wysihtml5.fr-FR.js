@@ -18,8 +18,7 @@
               unordered: "Liste à puces",
               ordered: "Liste numérotée",
               outdent: "Diminuer le retrait",
-              indent: "Augmenter le retrait",
-              indered: "Augmenter le retrait"
+              indent: "Augmenter le retrait"
         },
         link: {
               insert: "Insérer un lien",
