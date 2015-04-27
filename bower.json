@@ -1,0 +1,13 @@
+{
+    "name": "bootstrap-wysihtml5",
+    "description": "Simple, beautiful wysiwyg editor",
+    "homepage": "http://jhollingworth.github.com/bootstrap-wysihtml5",
+    "version": "0.0.2",
+    "main": "./dist/**.*",
+    "author": "jhollingworth",
+    "repository": {
+        "type": "git",
+        "url": "git@github.com:jhollingworth/bootstrap-wysihtml5.git"
+    },
+    "license": "GPL"
+}
