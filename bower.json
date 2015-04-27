@@ -3,7 +3,10 @@
     "description": "Simple, beautiful wysiwyg editor",
     "homepage": "http://jhollingworth.github.com/bootstrap-wysihtml5",
     "version": "0.0.2",
-    "main": "./dist/**.*",
+    "main": [
+        "./dist/bootstrap-wysihtml5-0.0.2.js",
+        "./dist/bootstrap-wysihtml5-0.0.2.css"
+    ],
     "author": "jhollingworth",
     "repository": {
         "type": "git",
