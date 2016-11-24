@@ -170,6 +170,12 @@
                 'style': "display:none"
             });
             var culture = options.locale || defaultOptions.locale || "en";
+            var locale_dir = options.locale_dir || defaultOptions.locale_dir;
+
+            $('head').append('<script src="' + locale_dir + '/bootstrap-wysihtml5.' + culture + '.js"></script>');
+
+            if(typeof locale[culture] == 'undefined') culture = 'en';
+
             for(var key in defaultOptions) {
                 var value = false;
 
@@ -451,7 +457,8 @@
             }
         },
         stylesheets: ["./lib/css/wysiwyg-color.css"], // (path_to_project/lib/css/wysiwyg-color.css)
-        locale: "en"
+        locale: "en",
+        locale_dir: "./src/locales",
     };
 
     if (typeof $.fn.wysihtml5.defaultOptionsCache === 'undefined') {
